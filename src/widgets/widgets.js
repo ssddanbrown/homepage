@@ -9,6 +9,7 @@ import azuredevops from "./azuredevops/widget";
 import backrest from "./backrest/widget";
 import bazarr from "./bazarr/widget";
 import beszel from "./beszel/widget";
+import bookstack from "./bookstack/widget";
 import caddy from "./caddy/widget";
 import calendar from "./calendar/widget";
 import calibreweb from "./calibreweb/widget";
@@ -156,6 +157,7 @@ const widgets = {
   backrest,
   bazarr,
   beszel,
+  bookstack,
   caddy,
   calibreweb,
   changedetectionio,

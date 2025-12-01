@@ -119,6 +119,8 @@ export default async function credentialedProxyHandler(req, res, map) {
           // v1 does not require a key
           headers.Authorization = `Bearer ${widget.key}`;
         }
+      } else if (widget.type === "bookstack") {
+        headers.Authorization = `Token ${widget.token_id}:${widget.token_secret}`;
       } else {
         headers["X-API-Key"] = `${widget.key}`;
       }

@@ -1120,5 +1120,11 @@
       "songs": "Songs",
       "time":  "Time",
       "artists": "Artists"
+    },
+    "bookstack": {
+      "shelves": "Shelves",
+      "books": "Books",
+      "chapters": "Chapters",
+      "pages": "Pages"
     }
 }
